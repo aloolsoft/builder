@@ -26,12 +26,12 @@ const HeroWithRightImage = ({
 }: HeroWithRightImageProps) => {
     return (
         <section className="w-full p-4">
-            <div className="container mx-auto flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-20 px-4 md:px-8">
+            <div className="container hero-kicker bg-primary mx-auto flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-20 px-4 md:px-8">
                 {/* Text Section */}
                 <div className="w-full lg:w-1/2 flex flex-col items-start justify-center text-left">
                 {overheadlabel && (
               <div className="flex items-center gap-2">
-                  <div className="w-10 h-px bg-primary border-1 border-primary"></div>
+                  <div className="w-10 h-px bg-primary border border-primary"></div>
                   <p className="text-sm text-primary font-medium uppercase tracking-wider">
                   {overheadlabel}
                   </p>

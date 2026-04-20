@@ -28,7 +28,7 @@ class SiteBlock(Document):
 
 	if TYPE_CHECKING:
 		from frappe.types import DF
-		from sitebuilder.sitebuilder.doctype.site_block_field.site_block_field import SiteBlockField
+		from builder.builder.doctype.site_block_field.site_block_field import SiteBlockField
 
 		fields: DF.Table[SiteBlockField]
 		module: DF.Link | None

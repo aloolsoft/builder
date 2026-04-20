@@ -14,7 +14,7 @@ const AppRoutes = () => {
    
     <Routes>
       <Route path="/" element={<Navigate to="/home" />} />
-      <Route path="/:pageName" element={ <DynamicPage />} />
+      <Route path="/:pageName" element={<Layout> <DynamicPage /></Layout>} />
 
       <Route path="/login" element={<ProtectedRoute requireAuth={false}>
                   <Login /> </ProtectedRoute>} />
